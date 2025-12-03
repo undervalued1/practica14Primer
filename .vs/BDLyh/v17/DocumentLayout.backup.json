@@ -1,0 +1,137 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\petr1\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\BDLyh\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{22650778-8961-45D9-8473-B8D9C5053F83}|BDLyh\\BDLyh.csproj|c:\\users\\petr1\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\bdlyh\\bdlyh\\pages\\paga.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{22650778-8961-45D9-8473-B8D9C5053F83}|BDLyh\\BDLyh.csproj|solutionrelative:bdlyh\\pages\\paga.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22650778-8961-45D9-8473-B8D9C5053F83}|BDLyh\\BDLyh.csproj|c:\\users\\petr1\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\bdlyh\\bdlyh\\pages\\paga.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{22650778-8961-45D9-8473-B8D9C5053F83}|BDLyh\\BDLyh.csproj|solutionrelative:bdlyh\\pages\\paga.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22650778-8961-45D9-8473-B8D9C5053F83}|BDLyh\\BDLyh.csproj|c:\\users\\petr1\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\bdlyh\\bdlyh\\pages\\studentcource.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{22650778-8961-45D9-8473-B8D9C5053F83}|BDLyh\\BDLyh.csproj|solutionrelative:bdlyh\\pages\\studentcource.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22650778-8961-45D9-8473-B8D9C5053F83}|BDLyh\\BDLyh.csproj|c:\\users\\petr1\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\bdlyh\\bdlyh\\models\\courcestudent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{22650778-8961-45D9-8473-B8D9C5053F83}|BDLyh\\BDLyh.csproj|solutionrelative:bdlyh\\models\\courcestudent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22650778-8961-45D9-8473-B8D9C5053F83}|BDLyh\\BDLyh.csproj|c:\\users\\petr1\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\bdlyh\\bdlyh\\service\\studentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{22650778-8961-45D9-8473-B8D9C5053F83}|BDLyh\\BDLyh.csproj|solutionrelative:bdlyh\\service\\studentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22650778-8961-45D9-8473-B8D9C5053F83}|BDLyh\\BDLyh.csproj|c:\\users\\petr1\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\bdlyh\\bdlyh\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{22650778-8961-45D9-8473-B8D9C5053F83}|BDLyh\\BDLyh.csproj|solutionrelative:bdlyh\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22650778-8961-45D9-8473-B8D9C5053F83}|BDLyh\\BDLyh.csproj|c:\\users\\petr1\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\bdlyh\\bdlyh\\models\\passport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{22650778-8961-45D9-8473-B8D9C5053F83}|BDLyh\\BDLyh.csproj|solutionrelative:bdlyh\\models\\passport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "StudentCource.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\petr1\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\BDLyh\\BDLyh\\Pages\\StudentCource.xaml.cs",
+              "RelativeDocumentMoniker": "BDLyh\\Pages\\StudentCource.xaml.cs",
+              "ToolTip": "C:\\Users\\petr1\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\BDLyh\\BDLyh\\Pages\\StudentCource.xaml.cs",
+              "RelativeToolTip": "BDLyh\\Pages\\StudentCource.xaml.cs",
+              "ViewState": "AgIAADIAAAAAAAAAAAAcwEkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T05:56:09.645Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CourceStudent.cs",
+              "DocumentMoniker": "C:\\Users\\petr1\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\BDLyh\\BDLyh\\Models\\CourceStudent.cs",
+              "RelativeDocumentMoniker": "BDLyh\\Models\\CourceStudent.cs",
+              "ToolTip": "C:\\Users\\petr1\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\BDLyh\\BDLyh\\Models\\CourceStudent.cs",
+              "RelativeToolTip": "BDLyh\\Models\\CourceStudent.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAgwCIAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T05:55:27.04Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\petr1\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\BDLyh\\BDLyh\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "BDLyh\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\petr1\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\BDLyh\\BDLyh\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "BDLyh\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T05:51:05.093Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "StudentService.cs",
+              "DocumentMoniker": "C:\\Users\\petr1\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\BDLyh\\BDLyh\\Service\\StudentService.cs",
+              "RelativeDocumentMoniker": "BDLyh\\Service\\StudentService.cs",
+              "ToolTip": "C:\\Users\\petr1\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\BDLyh\\BDLyh\\Service\\StudentService.cs",
+              "RelativeToolTip": "BDLyh\\Service\\StudentService.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAA3wEAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T17:50:57.565Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Paga.xaml",
+              "DocumentMoniker": "C:\\Users\\petr1\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\BDLyh\\BDLyh\\Pages\\Paga.xaml",
+              "RelativeDocumentMoniker": "BDLyh\\Pages\\Paga.xaml",
+              "ToolTip": "C:\\Users\\petr1\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\BDLyh\\BDLyh\\Pages\\Paga.xaml*",
+              "RelativeToolTip": "BDLyh\\Pages\\Paga.xaml*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-12-01T17:37:52.438Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Passport.cs",
+              "DocumentMoniker": "C:\\Users\\petr1\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\BDLyh\\BDLyh\\Models\\Passport.cs",
+              "RelativeDocumentMoniker": "BDLyh\\Models\\Passport.cs",
+              "ToolTip": "C:\\Users\\petr1\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\BDLyh\\BDLyh\\Models\\Passport.cs",
+              "RelativeToolTip": "BDLyh\\Models\\Passport.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T17:50:54.102Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Paga.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\petr1\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\BDLyh\\BDLyh\\Pages\\Paga.xaml.cs",
+              "RelativeDocumentMoniker": "BDLyh\\Pages\\Paga.xaml.cs",
+              "ToolTip": "C:\\Users\\petr1\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\BDLyh\\BDLyh\\Pages\\Paga.xaml.cs",
+              "RelativeToolTip": "BDLyh\\Pages\\Paga.xaml.cs",
+              "ViewState": "AgIAAE8AAAAAAAAAAAAuwHMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T17:42:15.765Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
